@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taqueria El Carbon | Tacos al Carbón in Sterling, IL</title>
+  <meta name="description" content="Steak tacos al carbón grilled over the coals — a Sterling, Illinois favorite. Carne asada, chorizo, burritos, tortas and quesadillas made fresh. Dine-in, carry-out &amp; curbside on W 4th St. Call (815) 622-9350." />
+  <meta name="theme-color" content="#B3121B" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="Taqueria El Carbon" />
+  <meta property="og:title" content="Taqueria El Carbon — Tacos al Carbón in Sterling, IL" />
+  <meta property="og:description" content="Steak tacos grilled al carbón — the Sterling favorite. Carne asada, chorizo, burritos &amp; tortas made fresh on W 4th St." />
+  <meta property="og:image" content="https://321david123.github.io/taqueria-el-carbon-sterling/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="1067" />
+  <meta property="og:url" content="https://321david123.github.io/taqueria-el-carbon-sterling/" />
+  <link rel="canonical" href="https://321david123.github.io/taqueria-el-carbon-sterling/" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Taqueria El Carbon — Tacos al Carbón in Sterling, IL" />
+  <meta name="twitter:description" content="Steak tacos grilled al carbón — a Sterling favorite. Made fresh on W 4th St." />
+  <meta name="twitter:image" content="https://321david123.github.io/taqueria-el-carbon-sterling/assets/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- If JS is disabled, never leave reveal content hidden -->
+  <noscript><style>
+    .reveal{opacity:1!important;transform:none!important}
+    .hero__img{animation:none!important}
+  </style></noscript>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Taqueria El Carbon",
+    "servesCuisine": "Mexican",
+    "image": "https://321david123.github.io/taqueria-el-carbon-sterling/assets/og-image.jpg",
+    "telephone": "+1-815-622-9350",
+    "priceRange": "$",
+    "url": "https://321david123.github.io/taqueria-el-carbon-sterling/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1104 W 4th St",
+      "addressLocality": "Sterling",
+      "addressRegion": "IL",
+      "postalCode": "61081",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#menu" class="skip-link">Skip to menu</a>
+
+  <!-- Grain / noise overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Taqueria El Carbon home">
+        <span class="nav__mark" aria-hidden="true">EC</span>
+        <span class="nav__name">El Carbón</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#signature">Al Carbón</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="tel:+18156229350" class="btn btn--ghost nav__call">(815) 622-9350</a>
+        <a href="tel:+18156229350" class="btn btn--solid">Call to Order</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="overlayMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-screen overlay menu -->
+  <div class="overlay" id="overlayMenu" aria-hidden="true">
+    <nav class="overlay__nav" aria-label="Mobile">
+      <a href="#story">Story</a>
+      <a href="#signature">Al Carbón</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="overlay__cta">
+      <a href="tel:+18156229350" class="btn btn--solid">Call (815) 622-9350</a>
+      <a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener" class="btn btn--ghost">Get Directions</a>
+    </div>
+    <p class="overlay__addr">1104 W 4th St · Sterling, Illinois</p>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img" src="assets/hero.jpg" alt="" fetchpriority="high" decoding="async" />
+        <div class="hero__scrim"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Sterling, Illinois &bull; Tacos al Carbón</p>
+        <h1 class="hero__title">
+          <span class="hero__script">El&nbsp;Carbón</span>
+          <span class="hero__sub">Taquería &amp; Grill</span>
+        </h1>
+        <p class="hero__tagline">Steak tacos grilled over the coals — <em>al carbón</em>, the way Sterling loves them.</p>
+        <div class="hero__actions">
+          <a href="tel:+18156229350" class="btn btn--solid btn--lg">Call to Order</a>
+          <a href="#menu" class="btn btn--outline btn--lg">View the Menu</a>
+        </div>
+        <div class="hero__rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>"Best tacos ever &bull; the steak tacos are amazing."</span>
+        </div>
+      </div>
+      <a href="#story" class="hero__scrollcue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <div class="story__wrap">
+        <div class="story__text">
+          <p class="kicker"><span class="kicker__line"></span>Nuestra Historia</p>
+          <h2 class="story__title">A neighborhood taquería built on the fire.</h2>
+          <p>At Taqueria El Carbon, everything starts at the grill. <em>Al carbón</em> means cooked over the coals — and it's the reason locals keep coming back for our steak tacos, smoky carne asada and grilled chorizo. Nothing fancy, nothing frozen. Just real Mexican cooking made fresh to order on W 4th Street.</p>
+          <p>We're a small, family-run spot in Sterling where the tortillas are warm, the salsas are made in-house and the plates come out generous. Regulars call it "authentic" and "the best tacos in town" — and we cook every order like it's for family.</p>
+          <a href="#signature" class="link-underline">Meet the al carbón &rarr;</a>
+          <div class="story__stats">
+            <div class="stat">
+              <span class="stat__num" data-count="100" data-suffix="%">0</span>
+              <span class="stat__label">Grilled to order</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num stat__num--word">Fresh</span>
+              <span class="stat__label">Salsas made in-house</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num stat__num--word">Familia</span>
+              <span class="stat__label">Family-run in Sterling</span>
+            </div>
+          </div>
+        </div>
+        <div class="story__media">
+          <img src="assets/grill.jpg" alt="Charred, fire-grilled steak sliced fresh — cooked al carbón" loading="lazy" decoding="async" width="600" height="450" />
+          <div class="story__badge">
+            <span class="story__badge-script">Al Carbón</span>
+            <span class="story__badge-sub">Grilled over the coals</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE DISHES ============ -->
+    <section class="sig" id="signature">
+      <div class="sig__head">
+        <p class="kicker kicker--center"><span class="kicker__line"></span>Lo Mejor de la Casa<span class="kicker__line"></span></p>
+        <h2 class="section-title">The reason they drive across town</h2>
+      </div>
+
+      <article class="sig__row">
+        <div class="sig__img reveal-img">
+          <img src="assets/carne-asada.jpg" alt="Steak tacos al carbón — grilled carne asada with onion and cilantro on warm corn tortillas" loading="lazy" decoding="async" width="500" height="600" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">01</span>
+          <h3 class="sig__name">Tacos de Asada al Carbón</h3>
+          <p>Our signature. Steak grilled over the coals until the edges char, then piled onto warm tortillas with onion, cilantro and a squeeze of lime. The taco Sterling asks for by name.</p>
+          <span class="sig__price">Steak &bull; al carbón</span>
+          <a href="#menu" class="link-underline sig__link">See the tacos &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row sig__row--rev">
+        <div class="sig__img reveal-img">
+          <img src="assets/tacos.jpg" alt="A trio of street tacos with chorizo, al pastor and grilled onion" loading="lazy" decoding="async" width="500" height="600" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">02</span>
+          <h3 class="sig__name">Tacos de Chorizo &amp; Pastor</h3>
+          <p>House chorizo griddled crisp, and marinated al pastor with a hint of pineapple. Street-style tacos on double corn tortillas — order a few and try them all.</p>
+          <span class="sig__price">Chorizo &bull; Pastor &bull; Carnitas</span>
+          <a href="#menu" class="link-underline sig__link">More tacos &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row">
+        <div class="sig__img reveal-img">
+          <img src="assets/burrito.jpg" alt="An overstuffed steak burrito wrapped in a flour tortilla, cut in half" loading="lazy" decoding="async" width="500" height="600" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">03</span>
+          <h3 class="sig__name">Burritos &amp; Tortas</h3>
+          <p>Big, hand-rolled burritos and pressed tortas stacked with grilled asada, rice, beans and fresh pico. Enough to fill you up and take half home for later.</p>
+          <span class="sig__price">Made to order</span>
+          <a href="#menu" class="link-underline sig__link">On the menu &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row sig__row--rev">
+        <div class="sig__img reveal-img">
+          <img src="assets/quesadilla.jpg" alt="A melted cheese quesadilla with grilled steak and fresh salsa" loading="lazy" decoding="async" width="500" height="600" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">04</span>
+          <h3 class="sig__name">Quesadillas &amp; Plates</h3>
+          <p>Griddled quesadillas oozing with cheese and your choice of grilled meat, plus full plates of carne asada with rice, beans and warm tortillas. Comfort, the al carbón way.</p>
+          <span class="sig__price">Quesadillas &bull; Platos</span>
+          <a href="#menu" class="link-underline sig__link">See the plates &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ AL CARBON BANNER ============ -->
+    <section class="banner" aria-label="Order ahead">
+      <div class="banner__inner">
+        <span class="banner__script">Para llevar</span>
+        <h2 class="banner__title">Call ahead &amp; it's ready to go</h2>
+        <p>Dine-in, carry-out and curbside pickup on W 4th Street. Just call <strong>(815) 622-9350</strong>.</p>
+      </div>
+    </section>
+
+    <!-- ============ FULL MENU ============ -->
+    <section class="menu" id="menu">
+      <div class="menu__head">
+        <p class="kicker kicker--center"><span class="kicker__line"></span>El Menú<span class="kicker__line"></span></p>
+        <h2 class="section-title">The menu</h2>
+        <p class="menu__note">Grilled to order, generous and fresh. Tap a category to explore.</p>
+      </div>
+
+      <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Menu categories"></div>
+      <div class="menu__panels" id="menuPanels"></div>
+
+      <p class="menu__disclaimer">Menu is a representative sample — please call for today's full offerings, combos and prices.</p>
+
+      <div class="menu__cta">
+        <a href="tel:+18156229350" class="btn btn--solid btn--lg">Call to Order</a>
+        <a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener" class="btn btn--outline btn--lg">Get Directions</a>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="menu__head">
+        <p class="kicker kicker--center"><span class="kicker__line"></span>La Galería<span class="kicker__line"></span></p>
+        <h2 class="section-title">Straight off the grill</h2>
+      </div>
+      <div class="swiper gallery__swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide gallery__slide"><img src="assets/carne-asada.jpg" alt="Steak tacos al carbón with onion and cilantro" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/grill.jpg" alt="Charred, fire-grilled steak sliced fresh" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/tacos.jpg" alt="Street-style tacos on double corn tortillas" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/burrito.jpg" alt="A big steak burrito cut in half" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/quesadilla.jpg" alt="A cheesy grilled quesadilla with salsa" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/salsas.jpg" alt="Fresh house salsas, limes and chips" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/drinks.jpg" alt="Ice-cold horchata and agua fresca" loading="lazy" decoding="async" /></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" aria-label="What we offer">
+      <div class="features__head">
+        <p class="kicker kicker--center"><span class="kicker__line"></span>Por qué El Carbón<span class="kicker__line"></span></p>
+        <h2 class="section-title">Why Sterling keeps coming back</h2>
+      </div>
+      <div class="features__grid">
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.2 2.6 1.3 4.4.4 5.7 1.8-.4 2.6-1.8 2.6-3.5 2.2 2.2 3 5.3 2.2 8.4-.9 3.5-4 6-7.7 6-3.7 0-6.8-2.6-7.3-6.4-.4-3.4 1.7-6 3.9-7.7-.4 1.7 0 3 1.2 3.9C10.6 8.1 11 5.6 12 3z"/></svg>
+          <h3>Al Carbón</h3>
+          <p>Steak and chorizo grilled over the coals — that smoky char is the whole point.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v9a5 5 0 0 0 10 0V3M12 17v4M5 3h14"/></svg>
+          <h3>Made to Order</h3>
+          <p>Every taco, torta and plate is cooked fresh when you order it — never sitting.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <h3>Carry-Out</h3>
+          <p>Call ahead at (815) 622-9350 and your order is bagged and ready to grab.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V8a1 1 0 0 1 1-1h9v9M13 9h4l3 3.5V16M3 16h17"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          <h3>Curbside</h3>
+          <p>Short on time? Pull up out front and we'll bring it right to your car.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a8 8 0 0 1 16 0M3 14h18l-1.5 4.5a1.5 1.5 0 0 1-1.4 1H5.9a1.5 1.5 0 0 1-1.4-1L3 14zM12 6V3"/></svg>
+          <h3>Fresh Salsas</h3>
+          <p>Red, green and pico made in-house daily — mild to bring-the-heat.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-1 8a3 3 0 0 1-6 0L8 3zM12 14v5M8 21h8"/></svg>
+          <h3>Aguas Frescas</h3>
+          <p>Horchata, jamaica and Jarritos to wash it all down — ice cold.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h3>On W 4th St</h3>
+          <p>Easy to find in Sterling with private-lot parking right out front.</p>
+        </div>
+        <div class="feature">
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><circle cx="16.5" cy="8.5" r="2.2"/><path d="M4 20v-1a5 5 0 0 1 10 0v1M14.5 20v-.5a4 4 0 0 1 5.5-3.7"/></svg>
+          <h3>Family-Run</h3>
+          <p>A small local taquería where every order is cooked like it's for family.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews" id="reviews">
+      <div class="menu__head">
+        <p class="kicker kicker--center kicker--light"><span class="kicker__line"></span>Lo que dicen<span class="kicker__line"></span></p>
+        <h2 class="section-title section-title--light">Loved by the neighborhood</h2>
+      </div>
+      <div class="swiper reviews__swiper">
+        <div class="swiper-wrapper" id="reviewsWrapper"></div>
+        <div class="swiper-pagination reviews__pag"></div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit" id="visit">
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="kicker"><span class="kicker__line"></span>Visítanos</p>
+          <h2 class="section-title">Find us in Sterling</h2>
+          <div class="visit__block">
+            <h3>Address</h3>
+            <p><a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener">1104 W 4th St<br />Sterling, IL 61081</a></p>
+          </div>
+          <div class="visit__block">
+            <h3>Phone</h3>
+            <p><a href="tel:+18156229350">(815) 622-9350</a></p>
+          </div>
+          <div class="visit__block">
+            <h3>Hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><th scope="row">Mon – Fri</th><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><th scope="row">Saturday</th><td>10:00 AM – 4:00 PM</td></tr>
+                <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+            <p class="hours__note">Hours can vary — please call ahead to confirm.</p>
+          </div>
+          <div class="visit__actions">
+            <a href="tel:+18156229350" class="btn btn--solid">Call to Order</a>
+            <a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener" class="btn btn--outline">Get Directions</a>
+          </div>
+        </div>
+        <div class="visit__map">
+          <iframe
+            title="Map to Taqueria El Carbon, 1104 W 4th St, Sterling, IL"
+            src="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="nav__mark" aria-hidden="true">EC</span>
+        <span class="footer__script">El Carbón</span>
+        <p class="footer__tag">Tacos al carbón, grilled over the coals in Sterling.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>1104 W 4th St<br />Sterling, IL 61081</p>
+        <p><a href="tel:+18156229350">(815) 622-9350</a></p>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon–Fri 10a–8p<br />Sat 10a–4p<br />Sun Closed</p>
+      </div>
+      <div class="footer__col">
+        <h4>Order &amp; Follow</h4>
+        <ul class="footer__links">
+          <li><a href="tel:+18156229350">Call to Order</a></li>
+          <li><a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener">Directions</a></li>
+          <li><a href="https://www.facebook.com/taqueriaelcarbon1104/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p>&copy; <span id="year">2026</span> Taqueria El Carbon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile action bar -->
+  <div class="actionbar" aria-label="Quick actions">
+    <a href="tel:+18156229350" class="actionbar__btn actionbar__btn--primary"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h3l1.4 4-2 1.4a11 11 0 0 0 5.2 5.2l1.4-2 4 1.4v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4z"/></svg>Call</a>
+    <a href="#menu" class="actionbar__btn"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Menu</a>
+    <a href="https://www.google.com/maps?q=Taqueria+El+Carbon,+1104+W+4th+St,+Sterling,+IL+61081" target="_blank" rel="noopener" class="actionbar__btn"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+  <script>/* visibility failsafe: show content even if GSAP is delayed/blocked/throttled */setTimeout(function(){document.querySelectorAll(".reveal,[data-reveal]").forEach(function(e){e.classList.add("is-in")});document.querySelectorAll(".reveal-img").forEach(function(e){e.classList.add("is-in")});document.querySelectorAll("[data-hero-line],.hero__title .line>span,.hero__content").forEach(function(e){e.style.opacity="1";e.style.transform="none";e.style.visibility="visible"})},2200);</script>
+</body>
+</html>

@@ -13,58 +13,58 @@
   /* ============================================================
      MENU DATA
      Representative taquería menu. Item names reflect the real
-     specialties (tacos al carbón / carne asada); prices are
-     illustrative — the on-page disclaimer asks guests to call
-     for today's exact offerings and pricing.
+     specialties (tacos al carbón / carne asada). Prices are not
+     listed here — the on-page disclaimer asks guests to call for
+     today's exact offerings and current pricing.
      ============================================================ */
   const MENU = [
     { section: 'Tacos al Carbón', items: [
-      { name: 'Taco de Asada', desc: 'Steak grilled al carbón, onion, cilantro and lime on a warm corn tortilla.', price: '$3.25' },
-      { name: 'Taco de Pastor', desc: 'Marinated al pastor pork with a touch of pineapple, onion and cilantro.', price: '$3.00' },
-      { name: 'Taco de Chorizo', desc: 'House Mexican chorizo, griddled crisp, with onion and cilantro.', price: '$3.00' },
-      { name: 'Taco de Carnitas', desc: 'Slow-cooked pork carnitas, onion, cilantro and fresh salsa.', price: '$3.00' },
-      { name: 'Taco de Pollo', desc: 'Grilled marinated chicken, onion and cilantro on double corn tortillas.', price: '$3.00' },
-      { name: 'Taco de Lengua', desc: 'Tender beef tongue, onion, cilantro and a squeeze of lime.', price: '$3.50' },
+      { name: 'Taco de Asada', desc: 'Steak grilled al carbón, onion, cilantro and lime on a warm corn tortilla.' },
+      { name: 'Taco de Pastor', desc: 'Marinated al pastor pork with a touch of pineapple, onion and cilantro.' },
+      { name: 'Taco de Chorizo', desc: 'House Mexican chorizo, griddled crisp, with onion and cilantro.' },
+      { name: 'Taco de Carnitas', desc: 'Slow-cooked pork carnitas, onion, cilantro and fresh salsa.' },
+      { name: 'Taco de Pollo', desc: 'Grilled marinated chicken, onion and cilantro on double corn tortillas.' },
+      { name: 'Taco de Lengua', desc: 'Tender beef tongue, onion, cilantro and a squeeze of lime.' },
     ]},
     { section: 'Burritos', items: [
-      { name: 'Burrito de Asada', desc: 'Grilled steak al carbón, rice, beans, pico de gallo and cheese in a flour tortilla.', price: '$9.50' },
-      { name: 'Burrito de Pastor', desc: 'Al pastor pork, rice, beans, onion, cilantro and salsa.', price: '$9.00' },
-      { name: 'Burrito California', desc: 'Steak, cheese dip, rice, beans, sour cream and guacamole.', price: '$10.00' },
-      { name: 'Burrito de Pollo', desc: 'Grilled chicken, rice, beans, lettuce, tomato and cheese.', price: '$9.00' },
-      { name: 'Bean & Cheese Burrito', desc: 'Refried beans and melted cheese — simple and satisfying.', price: '$6.00' },
+      { name: 'Burrito de Asada', desc: 'Grilled steak al carbón, rice, beans, pico de gallo and cheese in a flour tortilla.' },
+      { name: 'Burrito de Pastor', desc: 'Al pastor pork, rice, beans, onion, cilantro and salsa.' },
+      { name: 'Burrito California', desc: 'Steak, cheese dip, rice, beans, sour cream and guacamole.' },
+      { name: 'Burrito de Pollo', desc: 'Grilled chicken, rice, beans, lettuce, tomato and cheese.' },
+      { name: 'Bean & Cheese Burrito', desc: 'Refried beans and melted cheese — simple and satisfying.' },
     ]},
     { section: 'Tortas', items: [
-      { name: 'Torta de Asada', desc: 'Grilled steak, beans, lettuce, tomato, avocado, jalapeño and mayo on toasted bread.', price: '$9.00' },
-      { name: 'Torta de Milanesa', desc: 'Breaded steak, beans, lettuce, tomato, avocado and cheese.', price: '$9.00' },
-      { name: 'Torta de Pastor', desc: 'Al pastor pork, beans, avocado, onion and cilantro, pressed warm.', price: '$8.50' },
-      { name: 'Torta Cubana', desc: 'A stacked torta with steak, ham, chorizo, cheese and all the fixings.', price: '$10.00' },
+      { name: 'Torta de Asada', desc: 'Grilled steak, beans, lettuce, tomato, avocado, jalapeño and mayo on toasted bread.' },
+      { name: 'Torta de Milanesa', desc: 'Breaded steak, beans, lettuce, tomato, avocado and cheese.' },
+      { name: 'Torta de Pastor', desc: 'Al pastor pork, beans, avocado, onion and cilantro, pressed warm.' },
+      { name: 'Torta Cubana', desc: 'A stacked torta with steak, ham, chorizo, cheese and all the fixings.' },
     ]},
     { section: 'Quesadillas', items: [
-      { name: 'Quesadilla de Asada', desc: 'Flour tortilla, melted cheese and grilled steak with salsa on the side.', price: '$8.50' },
-      { name: 'Quesadilla de Pastor', desc: 'Melted cheese and marinated al pastor pork, onion and cilantro.', price: '$8.00' },
-      { name: 'Quesadilla de Pollo', desc: 'Grilled chicken and cheese with fresh pico de gallo.', price: '$8.00' },
-      { name: 'Cheese Quesadilla', desc: 'A big flour tortilla folded over plenty of melted cheese.', price: '$6.00' },
+      { name: 'Quesadilla de Asada', desc: 'Flour tortilla, melted cheese and grilled steak with salsa on the side.' },
+      { name: 'Quesadilla de Pastor', desc: 'Melted cheese and marinated al pastor pork, onion and cilantro.' },
+      { name: 'Quesadilla de Pollo', desc: 'Grilled chicken and cheese with fresh pico de gallo.' },
+      { name: 'Cheese Quesadilla', desc: 'A big flour tortilla folded over plenty of melted cheese.' },
     ]},
     { section: 'Platos', items: [
-      { name: 'Plato de Carne Asada', desc: 'Grilled steak al carbón with rice, beans, salad and warm tortillas.', price: '$13.00' },
-      { name: 'Plato de Pollo Asado', desc: 'Grilled marinated chicken with rice, beans and tortillas.', price: '$12.00' },
-      { name: 'Carnitas Plate', desc: 'Slow-cooked carnitas with rice, beans, pico de gallo and tortillas.', price: '$12.00' },
-      { name: 'Fajitas', desc: 'Steak or chicken grilled with peppers and onions, rice, beans and tortillas.', price: '$13.00' },
-      { name: 'Tacos Plate (3)', desc: 'Three tacos al carbón of your choice with rice and beans.', price: '$10.00' },
+      { name: 'Plato de Carne Asada', desc: 'Grilled steak al carbón with rice, beans, salad and warm tortillas.' },
+      { name: 'Plato de Pollo Asado', desc: 'Grilled marinated chicken with rice, beans and tortillas.' },
+      { name: 'Carnitas Plate', desc: 'Slow-cooked carnitas with rice, beans, pico de gallo and tortillas.' },
+      { name: 'Fajitas', desc: 'Steak or chicken grilled with peppers and onions, rice, beans and tortillas.' },
+      { name: 'Tacos Plate (3)', desc: 'Three tacos al carbón of your choice with rice and beans.' },
     ]},
     { section: 'Extras & Sides', items: [
-      { name: 'Chips & Salsa', desc: 'Crispy tortilla chips with our fresh house salsa.', price: '$3.00' },
-      { name: 'Guacamole', desc: 'Made fresh with avocado, lime, onion and cilantro.', price: '$4.00' },
-      { name: 'Rice & Beans', desc: 'Mexican rice and refried beans.', price: '$3.50' },
-      { name: 'Elote', desc: 'Grilled street corn with mayo, cheese, lime and chile.', price: '$4.00' },
-      { name: 'Extra Tortillas', desc: 'A warm stack of corn or flour tortillas.', price: '$1.50' },
+      { name: 'Chips & Salsa', desc: 'Crispy tortilla chips with our fresh house salsa.' },
+      { name: 'Guacamole', desc: 'Made fresh with avocado, lime, onion and cilantro.' },
+      { name: 'Rice & Beans', desc: 'Mexican rice and refried beans.' },
+      { name: 'Elote', desc: 'Grilled street corn with mayo, cheese, lime and chile.' },
+      { name: 'Extra Tortillas', desc: 'A warm stack of corn or flour tortillas.' },
     ]},
     { section: 'Bebidas', items: [
-      { name: 'Horchata', desc: 'House-made cinnamon rice drink, served ice cold.', price: '$3.00' },
-      { name: 'Agua de Jamaica', desc: 'Refreshing hibiscus agua fresca.', price: '$3.00' },
-      { name: 'Jarritos', desc: 'Classic Mexican soda — assorted flavors.', price: '$2.25' },
-      { name: 'Mexican Coca-Cola', desc: 'The glass bottle, made with cane sugar.', price: '$2.50' },
-      { name: 'Fountain Drink', desc: 'Assorted soft drinks with free refills.', price: '$2.00' },
+      { name: 'Horchata', desc: 'House-made cinnamon rice drink, served ice cold.' },
+      { name: 'Agua de Jamaica', desc: 'Refreshing hibiscus agua fresca.' },
+      { name: 'Jarritos', desc: 'Classic Mexican soda — assorted flavors.' },
+      { name: 'Mexican Coca-Cola', desc: 'The glass bottle, made with cane sugar.' },
+      { name: 'Fountain Drink', desc: 'Assorted soft drinks with free refills.' },
     ]},
   ];
 
@@ -98,12 +98,13 @@
         const item = document.createElement('div');
         item.className = 'menu__item';
         const desc = it.desc ? `<p class="menu__item-desc">${it.desc}</p>` : '';
+        const price = it.price ? `<span class="menu__item-price">${it.price}</span>` : '';
         item.innerHTML = `
           <div class="menu__item-head">
             <span class="menu__item-name">${it.name}</span>
             <span class="menu__dots" aria-hidden="true"></span>
           </div>
-          <span class="menu__item-price">${it.price}</span>
+          ${price}
           ${desc}`;
         list.appendChild(item);
       });
@@ -151,10 +152,10 @@
 
   /* ---------- Build reviews ---------- */
   const REVIEWS = [
-    { stars: 5, quote: 'Best tacos ever. The steak tacos are amazing!', author: 'Local guest', source: 'Google' },
-    { stars: 5, quote: 'The carne asada tacos, chorizo tacos and burritos were all absolutely delicious.', author: 'Local guest', source: 'Google' },
-    { stars: 5, quote: 'Authentic! Awesome food and service — a must-visit for authentic Mexican flavors.', author: 'Local guest', source: 'Google' },
-    { stars: 5, quote: 'Still say Taqueria El Carbon is one of the best Mexican spots around.', author: 'Sterling regular', source: 'Google' },
+    { stars: 5, quote: 'Best tacos ever. The steak tacos are amazing!', author: 'Local guest', source: 'From our guests' },
+    { stars: 5, quote: 'The carne asada tacos, chorizo tacos and burritos were all absolutely delicious.', author: 'Local guest', source: 'From our guests' },
+    { stars: 5, quote: 'Authentic! Awesome food and service — a must-visit for authentic Mexican flavors.', author: 'Local guest', source: 'From our guests' },
+    { stars: 5, quote: 'Still say Taqueria El Carbon is one of the best Mexican spots around.', author: 'Sterling regular', source: 'From our guests' },
   ];
   const revWrap = document.getElementById('reviewsWrapper');
   if (revWrap) {
